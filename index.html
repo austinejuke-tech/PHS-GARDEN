@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Garden Guess - 4 Clues 1 Plant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>🌿 Garden Guess</h1>
+            <span id="score-display" class="badge-score">Score: 0</span>
+        </header>
+
+        <p class="subtitle">Guess the garden plant from the 4 clues below:</p>
+
+        <!-- 2x2 Grid for the 4 Visual Clues -->
+        <div class="pics-grid" id="pics-grid"></div>
+
+        <!-- Answer Slots -->
+        <div class="answer-slots" id="answer-slots"></div>
+
+        <!-- Feedback Message -->
+        <p id="feedback-msg" class="feedback"></p>
+
+        <!-- Letter Bank & Controls -->
+        <div class="controls-area">
+            <div class="letter-bank" id="letter-bank"></div>
+            <div class="action-buttons">
+                <button id="clear-btn" class="btn secondary">Clear</button>
+            </div>
+        </div>
+
+        <!-- Informative Plant Card shown after guessing correctly -->
+        <div id="info-modal" class="modal hidden">
+            <div class="modal-content">
+                <span class="badge">Harvested!</span>
+                <h2 id="info-word">BITTERMELON</h2>
+                <p id="info-category" class="category"></p>
+                <div id="info-details" class="details-box"></div>
+                <button id="replay-btn" class="btn primary">Play Again ↻</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
